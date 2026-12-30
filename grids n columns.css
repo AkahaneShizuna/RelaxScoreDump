@@ -1,0 +1,25 @@
+/* grids will be found here */
+
+.about-the-me{
+	display: grid;
+    grid-template-columns: 3fr 1fr;
+    align-items: start;
+}
+
+.about-the-text{
+	grid-column: 1;
+}
+
+.about-images{
+	align-content: space-around;
+	grid-column: 2;
+	text-align: center;
+}
+
+
+	
+	
+}
+
+
+

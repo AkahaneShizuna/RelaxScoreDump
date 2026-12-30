@@ -1,0 +1,11 @@
+content:
+  - name: Homepage
+    label: "Homepage Test"
+    type: file
+    path: index.html
+    format: yaml-frontmatter
+    fields:
+      - name: test
+        type: string
+      - name: body
+        type: rich-text
