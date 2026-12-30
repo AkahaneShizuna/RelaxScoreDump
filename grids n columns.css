@@ -1,25 +1,40 @@
-/* grids will be found here */
+/* ____________________________Mod colors_______________________________________________________ */
 
-.about-the-me{
-	display: grid;
-    grid-template-columns: 3fr 1fr;
-    align-items: start;
+.mod-auto {
+    color: #6EBBFF;
 }
 
-.about-the-text{
-	grid-column: 1;
+.mod-HR {
+    color: #FF6E6E;
 }
 
-.about-images{
-	align-content: space-around;
-	grid-column: 2;
-	text-align: center;
+.mod-EZ {
+    color: #C9EC9C;
 }
 
-
-	
-	
+.mod-DA {
+    color: #8A66FF;
 }
 
+/* ____________________________Skillset colors_______________________________________________________ */
 
 
+.s-aim {
+    color: #D96B9B;
+}
+
+.s-speed {
+    color: #609ED6;
+}
+
+.s-tech {
+    color: #DC7070;
+}
+
+.s-aimcon {
+    color: #9878C9;
+}
+
+.s-alt {
+    color: #A77EAD;
+}
